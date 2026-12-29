@@ -1,6 +1,9 @@
 import os
+from pathlib import Path
 
-SECRET_KEY = os.environ.get("SECRET_KEY", "kravatpro-secret-key-change-this")
-ADMIN_PASSWORD = os.environ.get("ADMIN_PASSWORD", "KravatPro2026")
-BOT_TOKEN = os.environ.get("BOT_TOKEN", "")
+SECRET_KEY = os.environ.get("KravatPro2027", "")
+ADMIN_PASSWORD =983657575 os.environ.get("983657575", "")
+BOT_TOKEN =8355913800:AAGzDtjtCeQkZj1RKybC_yT7OZ0mn0Ga1vo os.environ.get("8355913800:AAGzDtjtCeQkZj1RKybC_yT7OZ0mn0Ga1vo", "")
 BASE_URL = os.environ.get("BASE_URL", "")
+
+DB_PATH = Path(os.environ.get("DB_PATH", "database/shop.db"))
